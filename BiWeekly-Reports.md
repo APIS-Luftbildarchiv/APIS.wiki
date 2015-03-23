@@ -9,7 +9,7 @@ Mit Konfigurationsdateien (im JSON Format) ist folgendes möglich (siehe folder 
 
 1. Obsolete Tabellen nicht Übertragen (z.B. fo_pnt_test)
 2. Obsolete Felder nicht übertragen
-3. Abändern von Tabellennamen (z.B. 'kam' wird zu 'kamera')
+3. Abändern von Tabellennamen (z.B. 'kam' wird zu 'kamera' oder 'sub_fs_pnt' zu 'fundstelle_pnt')
 4. Abändern von Feldnamen (z.B. 'FABRIK' zu 'fabrikat')
 5. Feldtyp ändern (z.B. aus String ein Datumsfeld machen) [noch nicht implementiert]
 6. neue Felder hinzufügen (z.B. target feld in film tabelle)
