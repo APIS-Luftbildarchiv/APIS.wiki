@@ -13,10 +13,10 @@ Mit Konfigurationsdateien (im JSON Format) ist folgendes möglich (siehe folder 
 4. Abändern von Feldnamen (z.B. 'FABRIK' zu 'fabrikat')
 5. Feldtyp ändern (z.B. aus String ein Datumsfeld machen) [noch nicht implementiert]
 6. neue Felder hinzufügen (z.B. target feld in film tabelle)
-7. neue Tabellen einfügen:
+7. neue Tabellen einfügen und mit Inhalten befüllen:
+* Inhalte aus Konfigurationsdatei (z.B. wetter tabelle (TARWI System), target Kategorien, ...)
+* Inhalte aus bestehenden Tabellen aggregieren:
 
-* eins
-* zwei
 
 ## Geplante Reports:
 * Fr. 03. April 2015
