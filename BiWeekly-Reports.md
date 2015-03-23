@@ -19,6 +19,8 @@ Mit Konfigurationsdateien (im JSON Format) ist folgendes möglich (siehe folder 
     * Einzelne Werte (unique values) aus einem Feld einer Tabelle aggregieren (z.B. projekt aus film.projekt) [noch nicht implementiert]
     * Aus verschiedenen Tabellen Einträge in einer neuen Tabelle aggregieren (z.B. fundart aus fragez, siedlung, verkehr, ... in einer Tabelle zusammengefasst)
 
+SpatialReference = MGI; EPSG: 4312 [muss ich noch einmal genau kontrollieren]
+
 
 ## Geplante Reports:
 * Fr. 03. April 2015
