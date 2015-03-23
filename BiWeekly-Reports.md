@@ -6,6 +6,7 @@
 zum Übertrag der APIS Daten in dr aktuellen ESRI FileGDB in eine neu Spatialite DB
 
 Mit Konfigurationsdateien (im JSON Format) ist folgendes möglich (siehe folder config):
+
 1. Obsolete Tabellen nicht Übertragen (z.B. fo_pnt_test)
 2. Obsolete Felder nicht übertragen
 3. Abändern von Tabellennamen (z.B.: 'kam' wird zu 'kamera')
