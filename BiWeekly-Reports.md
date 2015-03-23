@@ -1,6 +1,17 @@
 # BiWeekly Reports für APIS.
 
-## Fr. 20. März 2015
+## Mo. 23. März 2015
+
+### Python Skript "gdal2spatialite.py"
+zum Übertrag der APIS Daten in dr aktuellen ESRI FileGDB in eine neu Spatialite DB
+
+Mit Konfigurationsdateien (im JSON Format) ist folgendes möglich (siehe folder config):
+1. Obsolete Tabellen nicht Übertragen (z.B. fo_pnt_test)
+2. Obsolete Felder nicht übertragen
+3. Abändern von Tabellennamen (z.B.: 'kam' wird zu 'kamera')
+4. Abändern von Feldnamen (z.B.: 'FABRIK' zu 'fabrikat')
+5. Feldtyp ändern (z.B. aus String ein Datumsfeld machen) [noch nicht implementiert]
+6. neue Felder Hinzufügen (
 
 ## Geplante Reports:
 * Fr. 03. April 2015
