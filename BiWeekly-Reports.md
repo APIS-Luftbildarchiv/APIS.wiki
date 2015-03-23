@@ -18,6 +18,9 @@ Mit Konfigurationsdateien (im JSON Format) ist folgendes möglich (siehe folder 
 * Inhalte aus Konfigurationsdatei (z.B. wetter tabelle (TARWI System), target Kategorien, ...)
 * Inhalte aus bestehenden Tabellen aggregieren:
 
+- eins
+- zwei
+
 
 ## Geplante Reports:
 * Fr. 03. April 2015
