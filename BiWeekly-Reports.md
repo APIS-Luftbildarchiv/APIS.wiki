@@ -14,6 +14,7 @@ Mit Konfigurationsdateien (im JSON Format) ist folgendes möglich (siehe folder 
 5. Feldtyp ändern (z.B. aus String ein Datumsfeld machen) [noch nicht implementiert]
 6. neue Felder hinzufügen (z.B. target feld in film tabelle)
 7. neue Tabellen einfügen:
+
 * eins
 * zwei
 
