@@ -16,7 +16,7 @@ Mit Konfigurationsdateien (im JSON Format) ist folgendes möglich (siehe folder 
 7. neue Tabellen einfügen und mit Inhalten befüllen:
  * Inhalte aus Konfigurationsdatei (z.B. wetter tabelle (TARWI System), target Kategorien, ...)
  * Inhalte aus bestehenden Tabellen aggregieren:
-    * Einzelne Werte (unique values) aus einem Feld einer Tabelle aggregieren (z.B. projekt aus film.projekt)
+    * Einzelne Werte (unique values) aus einem Feld einer Tabelle aggregieren (z.B. projekt aus film.projekt)[noch nicht implementiert]
     * Aus verschiedenen Tabellen Einträge in einer neuen Tabelle aggregieren (z.B. fundart aus fragez, siedlung, verkehr, ... erstellen)
 
 
