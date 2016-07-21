@@ -36,3 +36,15 @@
     * type command: python -m pip install PyPDF2
     * Enter
 
+# Connect the APIS Plugin Repository with QGIS
+The APIS Plugin Repository has to be connected with the Plugin Manager.
+
+Open QGIS:
+
+1. Plugins > Manage and Install Plugins … 
+2. Settings
+3. At the Bottom click Add…
+    - Name: APIS QGIS Plugin Repository
+    - URL: http://digitalcartography.org/qgisplugins/plugins.xml
+    - OK
+
