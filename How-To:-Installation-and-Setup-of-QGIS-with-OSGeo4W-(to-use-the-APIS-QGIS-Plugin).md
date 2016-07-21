@@ -50,6 +50,7 @@ Open QGIS:
 
 # Install APIS Plugin
 In QGIS:
+
 1. Plugins > Manage and Install Plugins … 
 2. All > Search: “APIS”
 3. Select APIS > Install plugin
