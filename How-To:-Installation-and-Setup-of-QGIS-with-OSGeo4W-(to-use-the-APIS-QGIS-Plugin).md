@@ -55,3 +55,9 @@ In QGIS:
 2. All > Search: “APIS”
 3. Select APIS > Install plugin
 
+# Setup the Configuration of APIS in QGIS
+In QGIS:
+
+1. Database > APIS > Einstellungen (or use the wrench-icon in the interface)
+2. Open the Filedialog with the ‘...’-icon > Select the APIS INI Config File (Example File: )
+
