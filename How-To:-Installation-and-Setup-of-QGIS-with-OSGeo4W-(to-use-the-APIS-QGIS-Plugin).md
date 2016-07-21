@@ -26,3 +26,13 @@
 14. The installer suggests additional packages (dependencies). Accept them (CheckBox lower left) and continue the install with Next.
 15. Accept Licence Agreements > Next
 16. Finish
+
+# Install additional Python Packages
+1. Open the OSGeo4W Shell (Desktop or under C:\OSGeo4W64\OSGeo4W.bat)
+2. Download and install pip:
+    * type command: easy_install pip
+    * Enter
+3. Download and install PyPDF2 (For PDF Merging):
+    * type command: python -m pip install PyPDF2
+    * Enter
+
