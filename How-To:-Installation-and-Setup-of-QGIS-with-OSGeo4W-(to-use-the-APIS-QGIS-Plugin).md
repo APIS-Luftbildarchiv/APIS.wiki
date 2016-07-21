@@ -9,7 +9,7 @@
 8. Direct Connection > Next
 9. Choose Download Site (select the only available one, http://download.osgeo.org) > Next
 
-From the Select packages screen, select the following for installation:
+10. From the ****Select packages**** screen, select the following for installation:
 Desktop -> qgis: QGIS Desktop
 Libs -> qt4-devel
 Libs -> setuptools
