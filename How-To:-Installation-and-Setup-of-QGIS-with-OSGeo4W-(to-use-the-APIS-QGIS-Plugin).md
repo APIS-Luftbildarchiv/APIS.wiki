@@ -1,6 +1,6 @@
 # Install OSGeo4W
 1. Download OSGeo4W from [https://www.qgis.org/en/site/forusers/download.html](https://www.qgis.org/en/site/forusers/download.html)
-2. Choose **OSGeo4W Network Installer (64 bit)** (or 32 bit if you have a 32 bit Windows)
+2. Choose ***OSGeo4W Network Installer (64 bit)*** (or 32 bit if you have a 32 bit Windows)
 3. run/open osgeo4w-setup-x86_64.exe
 4. Advanced Install > Next
 5. Install from Internet > Next
@@ -8,14 +8,15 @@
 7. Select Local Package Directory > no changes > Next
 8. Direct Connection > Next
 9. Choose Download Site (select the only available one, http://download.osgeo.org) > Next
+10. From the ***Select packages*** screen, select the following for installation:
 
-10. From the ****Select packages**** screen, select the following for installation:
-Desktop -> qgis: QGIS Desktop
-Libs -> qt4-devel
-Libs -> setuptools
-Libs -> gdal-mrsid (mrsid support for qgis)
-Libs -> pyexiv2 (used for exif read/write)
-To do so: use the Search Field (example for  Desktop -> qgis: QGIS Desktop):
+* Desktop -> qgis: QGIS Desktop
+* Libs -> qt4-devel
+* Libs -> setuptools
+* Libs -> gdal-mrsid (mrsid support for qgis)
+* Libs -> pyexiv2 (used for exif read/write)
+
+11. To do so: use the Search Field (example for  Desktop -> qgis: QGIS Desktop):
 Type ‘qgis’ into the Search Field
 Open the Tree Desktop (+)
 Look for the package qgis: QGIS Desktop
