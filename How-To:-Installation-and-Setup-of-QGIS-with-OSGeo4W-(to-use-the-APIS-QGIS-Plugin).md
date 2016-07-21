@@ -17,12 +17,14 @@
 * Libs -> pyexiv2 (used for exif read/write)
 
 11. To do so: use the Search Field (example for  Desktop -> qgis: QGIS Desktop):
-Type ‘qgis’ into the Search Field
-Open the Tree Desktop (+)
-Look for the package qgis: QGIS Desktop
-Click on ‘Skip’ and use the newest available version of the package
-Do the Same for Libs -> qt4-devel, Libs -> setuptools, Libs -> gdal-mrsid, Libs-> pyexiv2
-Next
+
+* Type ‘qgis’ into the Search Field
+* Open the Tree Desktop (+)
+* Look for the package qgis: QGIS Desktop
+* Click on ‘Skip’ and use the newest available version of the package
+
+12. Do the Same for Libs -> qt4-devel, Libs -> setuptools, Libs -> gdal-mrsid, Libs-> pyexiv2
+13. Next
 The installer suggests additional packages (dependencies). Accept them (CheckBox lower left) and continue the install with Next.
 Accept Licence Agreements > Next
 Finish
