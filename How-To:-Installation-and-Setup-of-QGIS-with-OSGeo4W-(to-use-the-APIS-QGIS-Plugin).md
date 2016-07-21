@@ -60,4 +60,5 @@ In QGIS:
 
 1. Database > APIS > Einstellungen (or use the wrench-icon in the interface)
 2. Open the Filedialog with the ‘...’-icon > Select the APIS INI Config File (Example File: https://github.com/APIS-Luftbildarchiv/APIS/blob/master/apis_config_server.ini)
+3. Finally make sure to load the Image Registry (contains all available Images/Orthos/HiRes Information)
 
