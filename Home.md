@@ -1,4 +1,4 @@
 # APIS
 
 ## HowTo's
->> Menu on the left >> >> >>
+>> Menu on the right >> >> >>
