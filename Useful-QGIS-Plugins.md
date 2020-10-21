@@ -1,1 +1,0 @@
-* QuickMapService (BingMaps & Co) (Settings > Contributed Services > Get contributed pack)
